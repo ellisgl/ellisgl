@@ -2,7 +2,7 @@
 
 **Senior PHP engineer.** I've been writing PHP since 2000, building SaaS platforms, e-commerce sites and telecom systems.
 
-📫 **Open to senior PHP roles** (remote, or will relocate) · [LinkedIn](https://www.linkedin.com/in/kennethellismccall)
+📫 **Open to almost any role** (remote, or will relocate) · [LinkedIn](https://www.linkedin.com/in/kennethellismccall)
 
 #### 🐘 PHP
 Libraries I maintain, all on [Packagist](https://packagist.org/packages/geeklab/):
