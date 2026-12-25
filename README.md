@@ -13,7 +13,7 @@ Libraries I maintain, all on [Packagist](https://packagist.org/packages/geeklab/
 
 I also drafted PHP RFCs for a [`struct` data type](https://github.com/ellisgl/PHP-RFC-Struct-Data-Type), a [`static` class type](https://github.com/ellisgl/PHP-RFC-Static-Class-Type) and [advanced type hint validators](https://github.com/ellisgl/PHP-RFC-Advanced-Type-Hint-Validors).
 
-**Stack:** PHP 8.x · MySQL · PDO · Composer · PHPUnit · Codeception · PHPStan · REST APIs · JavaScript / TypeScript · Node.js / Bun · Go · Linux
+**Stack:** PHP 8.x · MySQL / MariaDB · Symfony · PHPUnit · Codeception · PHPStan · REST APIs · JavaScript / TypeScript · Node.js / Bun · Linux
 
 #### 📞 Telecom
 - **[Super VoIP SIP Tester](https://github.com/ellisgl/super-voip-sip-tester)**: a desktop app in Go for testing SIP servers and PBXs such as Asterisk and FreeSWITCH. It runs any number of softphones over UDP, TCP, TLS or WebSockets, and each call checks that audio really flows both ways, plus DTMF, transfers and call quality, with pcap export for Wireshark.
